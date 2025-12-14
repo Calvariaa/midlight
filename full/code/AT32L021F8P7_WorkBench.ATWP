@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+    <WorkBenchVersion>
+        <Version>V1.2.00</Version>
+    </WorkBenchVersion>
+    <MCUInfo>
+        <MCUSerials>AT32L021</MCUSerials>
+        <MCUName>AT32L021F8P7</MCUName>
+        <MCUPackage>TSSOP20</MCUPackage>
+    </MCUInfo>
+    <ADC1>
+        <Mode>
+            <ModeSub name="IN1" value="TRUE"/>
+        </Mode>
+        <Parameters>
+            <ParametersSub name="Channel_OrdinarySequence_1" value="ADC_CHANNEL_0"/>
+            <ParametersSub name="SamplingRate_OrdinarySequence_1" value="1.429"/>
+        </Parameters>
+    </ADC1>
+    <DEBUG>
+        <Mode>
+            <ModeSub name="SWD" value="TRUE"/>
+        </Mode>
+    </DEBUG>
+    <ERTC>
+        <Mode>
+            <ModeSub name="Wakeup timer" value="Wakeup timer"/>
+            <ModeSub name="ERTC_Enabled" value="TRUE"/>
+        </Mode>
+        <Parameters>
+            <ParametersSub name="ClockSourceSelect" value="ERTC_WAT_CLK_CK_B_16BITS"/>
+            <ParametersSub name="Counter" value="59"/>
+            <ParametersSub name="InterruptWakeupTimer" value="ENABLE"/>
+        </Parameters>
+    </ERTC>
+    <PWC>
+        <Mode>
+            <ModeSub name="VoltageMonitoring" value="TRUE"/>
+        </Mode>
+    </PWC>
+    <SPI1>
+        <Mode>
+            <ModeSub name="Mode" value="RX_Only_Simplex_Unidirect_Master"/>
+            <ModeSub name="CS_Signal" value="CS_Signal_Hard_Output"/>
+        </Mode>
+        <Parameters>
+            <ParametersSub name="TransmissionMode" value="SPI_TRANSMIT_SIMPLEX_RX"/>
+            <ParametersSub name="Mode" value="SPI_MODE_MASTER"/>
+            <ParametersSub name="DataSize" value="SPI_FRAME_16BIT"/>
+            <ParametersSub name="FirstBit" value="SPI_FIRST_BIT_MSB"/>
+            <ParametersSub name="ClkDivision" value="SPI_MCLK_DIV_4"/>
+            <ParametersSub name="ClockFrequency" value="20000000"/>
+        </Parameters>
+    </SPI1>
+    <SYSTEM>
+        <Mode>
+            <ModeSub name="Time_Base" value="TMR17"/>
+        </Mode>
+        <Parameters>
+            <ParametersSub name="Delay_Mode" value="Interrupt"/>
+        </Parameters>
+    </SYSTEM>
+    <USART2>
+        <Mode>
+            <ModeSub name="Mode" value="Asynchronous"/>
+        </Mode>
+        <Parameters>
+            <ParametersSub name="RealBaudRate" value="115274"/>
+            <ParametersSub name="PinsSwapping" value="TRUE"/>
+        </Parameters>
+    </USART2>
+    <DMA>
+        <ADC1>
+            <ParametersSub name="Instance" value="DMA1_Channel2"/>
+        </ADC1>
+    </DMA>
+    <NVIC>
+        <PendSV_Handler>1;3;0;0;0</PendSV_Handler>
+        <SysTick_Handler>1;3;0;0;0</SysTick_Handler>
+        <PVM_IRQHandler>0;0;0;0;0</PVM_IRQHandler>
+        <ERTC_IRQHandler>1;0;0;0;0</ERTC_IRQHandler>
+        <FLASH_IRQHandler>0;3;0;0;0</FLASH_IRQHandler>
+        <CRM_IRQHandler>0;3;0;0;0</CRM_IRQHandler>
+        <DMA1_Channel3_2_IRQHandler>0;0;0;0;0</DMA1_Channel3_2_IRQHandler>
+        <ADC1_IRQHandler>0;3;0;0;0</ADC1_IRQHandler>
+        <TMR17_GLOBAL_IRQHandler>1;0;0;0;0</TMR17_GLOBAL_IRQHandler>
+        <SPI1_IRQHandler>0;3;0;0;0</SPI1_IRQHandler>
+        <USART2_IRQHandler>0;3;0;0;0</USART2_IRQHandler>
+    </NVIC>
+    <GPIO>
+        <Signal SignalName="SPI1_CS" PinName="PA4">
+            <Parameters name="GPIO_PullType_Set" value="GPIO_PULL_UP"/>
+        </Signal>
+        <Signal SignalName="GPIO_Output" PinName="PB1">
+            <Parameters name="GPIO_PullType_Set" value="GPIO_PULL_DOWN"/>
+        </Signal>
+    </GPIO>
+    <ClockConfiguration>
+        <rtcsel>0</rtcsel>
+        <hext>8.000000</hext>
+        <pllhextdiv>0</pllhextdiv>
+        <pllrcs>1</pllrcs>
+        <pllmode>0</pllmode>
+        <pllmult>20</pllmult>
+        <pllms>1</pllms>
+        <pllns>160</pllns>
+        <pllfr>8</pllfr>
+        <sclkselect>1</sclkselect>
+        <ahbdiv>1</ahbdiv>
+        <apb1div>1</apb1div>
+        <apb2div>1</apb2div>
+        <hicktosclk>0</hicktosclk>
+        <clkout>0</clkout>
+        <clkoutdiv>1</clkoutdiv>
+        <adcdiv>4</adcdiv>
+        <usart1clocksel>0</usart1clocksel>
+        <usart2clocksel>0</usart2clocksel>
+        <i2c1clocksel>0</i2c1clocksel>
+        <systicsel>1</systicsel>
+    </ClockConfiguration>
+    <PINInfo>
+        <PinSub pinname="PA1" signalname="ADC1_IN1" signaltype="3"/>
+        <PinSub pinname="PA2" signalname="USART2_TX" signaltype="2"/>
+        <PinSub pinname="PA3" signalname="USART2_RX" signaltype="2"/>
+        <PinSub pinname="PA4" signalname="SPI1_CS" signaltype="2"/>
+        <PinSub pinname="PA5" signalname="SPI1_SCK" signaltype="2"/>
+        <PinSub pinname="PA6" signalname="SPI1_MISO" signaltype="2"/>
+        <PinSub pinname="PB1" signalname="GPIO_Output" signaltype="3"/>
+        <PinSub pinname="PA13" signalname="DEBUG_SWDIO" signaltype="2"/>
+        <PinSub pinname="PA14" signalname="DEBUG_SWCLK" signaltype="2"/>
+    </PINInfo>
+    <ProjectInfomation>
+        <ProjectName>AT32L021F8P7_WorkBench</ProjectName>
+        <ProjectLocation>C:/Users/Calvaria/Documents/Code/AT32/midlight</ProjectLocation>
+        <ToolchainIDE>CMake</ToolchainIDE>
+        <ARMCompiler>0</ARMCompiler>
+        <KeepUserCode>true</KeepUserCode>
+        <NotUsedPinAnalog>false</NotUsedPinAnalog>
+        <CodeSplitIP>true</CodeSplitIP>
+        <AddNecessaryFileFlag>true</AddNecessaryFileFlag>
+        <MinHeapSize>0x200</MinHeapSize>
+        <MinStackSize>0x400</MinStackSize>
+        <UseFirmware>true</UseFirmware>
+        <PackageVersion>V2.0.7</PackageVersion>
+    </ProjectInfomation>
+</Root>
